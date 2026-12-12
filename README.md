@@ -85,3 +85,4 @@ Related engineering work also lives under **[@DayaSah](https://github.com/DayaSa
 
 - 📧 **Email:** [foreverzaraa@gmail.com](mailto:foreverzaraa@gmail.com)
 - 👤 **Main account:** [@jagdishsah126](https://github.com/jagdishsah126)
+- 🌐 **Profile site:** [yourzara.github.io/YourZara](https://yourzara.github.io/YourZara/) — who I am, what I work on, and who I work for

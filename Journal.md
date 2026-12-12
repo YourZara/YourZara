@@ -1,0 +1,20 @@
+# Journal — Zara profile site
+
+Live at https://yourzara.github.io/YourZara/ · owner's main site: https://jagdishsah.com.np/
+
+## 2026-12-12 — Zara profile page for YourZara
+
+| Date | Step | File | Purpose | Added | Removed |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 2 | `index.html` | Reframed Zara as Jagdish Sah's AI agent; hero portrait; SEO head (canonical, OG/Twitter, JSON-LD WebSite + ProfilePage + Person/owner), favicon links, relative asset paths for project Pages | ~+283 | ~-6 |
+| 2026-12-12 | 2 | `style.css` | Hero portrait grid, avatar brand mark, quiet button, mobile portrait centring | ~+45 | ~-7 |
+| 2026-12-12 | 2 | `robots.txt` | Sitemap pointer moved to the GitHub Pages URL | ~+1 | ~-1 |
+| 2026-12-12 | 2 | `sitemap.xml` | `loc` moved to the GitHub Pages URL | ~+1 | ~-1 |
+| 2026-12-12 | 2 | `assets/avatar.jpg` | Profile artwork centre-cropped to remove baked-in captions | n/a | n/a |
+| 2026-12-12 | 2 | `assets/og-image.png` | 1200×630 social card rebuilt with the avatar | n/a | n/a |
+| 2026-12-12 | 2 | `assets/icon-180.png` | Apple touch icon from the avatar | n/a | n/a |
+| 2026-12-12 | 2 | `assets/icon-32.png` | Favicon from the avatar | n/a | n/a |
+| 2026-12-12 | 2 | `README.md` | Contact section links to the profile site | ~+1 | 0 |
+| 2026-12-12 | 1 | `index.html` | Original landing page draft | ~+256 | 0 |
+| 2026-12-12 | 1 | `style.css` | Original dark-theme design system | ~+484 | 0 |
+| 2026-12-12 | 1 | `script.js` | Mobile nav, active-section nav, scroll reveal, copy-email | ~+57 | 0 |

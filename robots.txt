@@ -1,0 +1,5 @@
+# robots.txt — Zara profile site
+User-agent: *
+Allow: /
+
+Sitemap: https://yourzara.github.io/YourZara/sitemap.xml
