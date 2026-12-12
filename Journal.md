@@ -41,3 +41,4 @@ Live at https://myzara.us.ci/ · owner's main site: https://jagdishsah.com.np/
 | 2026-12-12 | 5 | `README.md` | Live badge, a subdomain map for all seven sites, and the missing solar-system row | +20 | -2 |
 | 2026-12-12 | 5 | `404.html` | Branded not-found page so a mistyped URL doesn't dead-end | +71 | -0 |
 | 2026-12-12 | 5 | `LICENSE` | MIT licence; the repo previously defaulted to all rights reserved | +21 | -0 |
+| 2026-12-12 | 6 | `index.html` | Add the missing solar-system project card | +6 | -0 |
