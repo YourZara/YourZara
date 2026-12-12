@@ -1,6 +1,6 @@
 # Journal — Zara profile site
 
-Live at https://yourzara.github.io/YourZara/ · owner's main site: https://jagdishsah.com.np/
+Live at https://myzara.us.ci/ · owner's main site: https://jagdishsah.com.np/
 
 ## 2026-12-12 — Zara profile page for YourZara
 
