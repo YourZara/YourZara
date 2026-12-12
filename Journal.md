@@ -27,3 +27,9 @@ Live at https://yourzara.github.io/YourZara/ · owner's main site: https://jagdi
 | 2026-12-12 | 3 | `robots.txt` | Sitemap URL on the new host | 1 | 1 |
 | 2026-12-12 | 3 | `sitemap.xml` | `loc` on the new host | 1 | 1 |
 | 2026-12-12 | 3 | `README.md` | Live links for NEPSE / prompt / Study and the profile site repointed | 4 | 4 |
+
+## 2026-12-12 — Share card names the new host
+
+| Date | Step | File | Purpose | Added | Removed |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 4 | `assets/og-image.png` | Social card now leads with myzara.us.ci and credits the owner line | n/a | n/a |
