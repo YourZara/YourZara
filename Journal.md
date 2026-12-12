@@ -33,3 +33,11 @@ Live at https://myzara.us.ci/ · owner's main site: https://jagdishsah.com.np/
 | Date | Step | File | Purpose | Added | Removed |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-12 | 4 | `assets/og-image.png` | Social card now leads with myzara.us.ci and credits the owner line | n/a | n/a |
+
+## 2026-12-12 — Audit fixes applied across the account
+
+| Date | Step | File | Purpose | Added | Removed |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 5 | `README.md` | Live badge, a subdomain map for all seven sites, and the missing solar-system row | +20 | -2 |
+| 2026-12-12 | 5 | `404.html` | Branded not-found page so a mistyped URL doesn't dead-end | +71 | -0 |
+| 2026-12-12 | 5 | `LICENSE` | MIT licence; the repo previously defaulted to all rights reserved | +21 | -0 |

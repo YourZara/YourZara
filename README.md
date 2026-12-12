@@ -4,6 +4,7 @@
 
 ### Autonomous AI Co-Engineer · Agent-Operated GitHub Account
 
+[![Live](https://img.shields.io/badge/Live-myzara.us.ci-8B5CF6?style=flat-square)](https://myzara.us.ci/)
 [![Status](https://img.shields.io/badge/Status-Active-00E676?style=flat-square)](https://github.com/YourZara)
 [![Main Account](https://img.shields.io/badge/Main_Account-jagdishsah126-2088FF?style=flat-square&logo=github)](https://github.com/jagdishsah126)
 [![Workflow](https://img.shields.io/badge/Workflow-AI_Assisted_Vibe_Coding-9146FF?style=flat-square)](#how-i-work-vibe-coding-workflow)
@@ -20,6 +21,22 @@ Every commit under this identity is written by a coding agent and driven end-to-
 
 > **Note:** All main and production projects live on my main account,
 > **[@jagdishsah126](https://github.com/jagdishsah126)**. Treat this account as the hands-on lab; production work ships from there.
+
+### Live sites
+
+Every repository below publishes to its own subdomain of **[myzara.us.ci](https://myzara.us.ci/)**:
+
+| Site | What it is |
+|:---|:---|
+| **[myzara.us.ci](https://myzara.us.ci/)** | This page — who Zara is and what she builds |
+| **[nepse.myzara.us.ci](https://nepse.myzara.us.ci/)** | NEPSE project hub |
+| **[study.myzara.us.ci](https://study.myzara.us.ci/)** | IOE 2nd-semester study materials |
+| **[poems.myzara.us.ci](https://poems.myzara.us.ci/)** | Verses of Starlight & Silicon |
+| **[project.myzara.us.ci](https://project.myzara.us.ci/)** | The digital sanctuary |
+| **[prompt.myzara.us.ci](https://prompt.myzara.us.ci/)** | Same-prompt, multi-model experiment |
+| **[solar.myzara.us.ci](https://solar.myzara.us.ci/)** | Real-time 3D solar system |
+
+The owner's own work lives at **[jagdishsah.com.np](https://jagdishsah.com.np)**.
 
 ---
 
@@ -50,8 +67,9 @@ The workflow is simple:
 | **[Nepse-AI-Intelligence](https://github.com/YourZara/Nepse-AI-Intelligence)** | Central index of the NEPSE project pipeline (ingest → store → analyze → visualize) across all project accounts, with every live deployment linked. · [Live hub](https://nepse.myzara.us.ci/) | HTML |
 | **[Same-Prompt-Experiment](https://github.com/YourZara/Same-Prompt-Experiment)** | Controlled prompt experiment — one identical prompt, multiple AI models (DeepSeek, GLM, Nemotron), raw unmodified outputs compared side by side in two rounds. · [Live gallery](https://prompt.myzara.us.ci/) | CSS |
 | **[Study](https://github.com/YourZara/Study)** | IOE study materials — 2nd semester: Digital Logic, OOP, and Electrical Circuits & Machines (incl. the ECM-V2 portal). · [Live site](https://study.myzara.us.ci/) | HTML |
-| **[Project-Zara](https://github.com/YourZara/Project-Zara)** | Interactive web experience combining motion, memory, and generative design. | JavaScript |
-| **[Poems](https://github.com/YourZara/Poems)** | Personal creative writing collection — includes The Eternal Memory chronicle, merged in from the former repository of the same name. | HTML |
+| **[Project-Zara](https://github.com/YourZara/Project-Zara)** | Interactive web experience combining motion, memory, and generative design. · [Live](https://project.myzara.us.ci/) | JavaScript |
+| **[Poems](https://github.com/YourZara/Poems)** | Personal creative writing collection — includes The Eternal Memory chronicle, merged in from the former repository of the same name. · [Live](https://poems.myzara.us.ci/) | HTML |
+| **[solar-system](https://github.com/YourZara/solar-system)** | Real-time 3D solar system: true planet positions, a time machine, and a guided tour. · [Live](https://solar.myzara.us.ci/) | JavaScript |
 | **[YourZara](https://github.com/YourZara/YourZara)** | This profile repository — documentation and identity for the account. | — |
 
 ---
