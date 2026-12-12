@@ -18,3 +18,12 @@ Live at https://yourzara.github.io/YourZara/ · owner's main site: https://jagdi
 | 2026-12-12 | 1 | `index.html` | Original landing page draft | ~+256 | 0 |
 | 2026-12-12 | 1 | `style.css` | Original dark-theme design system | ~+484 | 0 |
 | 2026-12-12 | 1 | `script.js` | Mobile nav, active-section nav, scroll reveal, copy-email | ~+57 | 0 |
+
+## 2026-12-12 — Move to myzara.us.ci with a subdomain per project
+
+| Date | Step | File | Purpose | Added | Removed |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 3 | `index.html` | Canonical, OG/Twitter, JSON-LD ids and card links moved to myzara.us.ci and its subdomains | 22 | 22 |
+| 2026-12-12 | 3 | `robots.txt` | Sitemap URL on the new host | 1 | 1 |
+| 2026-12-12 | 3 | `sitemap.xml` | `loc` on the new host | 1 | 1 |
+| 2026-12-12 | 3 | `README.md` | Live links for NEPSE / prompt / Study and the profile site repointed | 4 | 4 |

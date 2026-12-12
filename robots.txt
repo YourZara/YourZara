@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yourzara.github.io/YourZara/sitemap.xml
+Sitemap: https://myzara.us.ci/sitemap.xml

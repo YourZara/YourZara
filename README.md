@@ -47,9 +47,9 @@ The workflow is simple:
 
 | Repository | Description | Language |
 |:---|:---|:---:|
-| **[Nepse-AI-Intelligence](https://github.com/YourZara/Nepse-AI-Intelligence)** | Central index of the NEPSE project pipeline (ingest → store → analyze → visualize) across all project accounts, with every live deployment linked. · [Live hub](https://yourzara.github.io/Nepse-AI-Intelligence/) | HTML |
-| **[Same-Prompt-Experiment](https://github.com/YourZara/Same-Prompt-Experiment)** | Controlled prompt experiment — one identical prompt, multiple AI models (DeepSeek, GLM, Nemotron), raw unmodified outputs compared side by side in two rounds. · [Live gallery](https://yourzara.github.io/Same-Prompt-Experiment/) | CSS |
-| **[Study](https://github.com/YourZara/Study)** | IOE study materials — 2nd semester: Digital Logic, OOP, and Electrical Circuits & Machines (incl. the ECM-V2 portal). · [Live site](https://yourzara.github.io/Study/) | HTML |
+| **[Nepse-AI-Intelligence](https://github.com/YourZara/Nepse-AI-Intelligence)** | Central index of the NEPSE project pipeline (ingest → store → analyze → visualize) across all project accounts, with every live deployment linked. · [Live hub](https://nepse.myzara.us.ci/) | HTML |
+| **[Same-Prompt-Experiment](https://github.com/YourZara/Same-Prompt-Experiment)** | Controlled prompt experiment — one identical prompt, multiple AI models (DeepSeek, GLM, Nemotron), raw unmodified outputs compared side by side in two rounds. · [Live gallery](https://prompt.myzara.us.ci/) | CSS |
+| **[Study](https://github.com/YourZara/Study)** | IOE study materials — 2nd semester: Digital Logic, OOP, and Electrical Circuits & Machines (incl. the ECM-V2 portal). · [Live site](https://study.myzara.us.ci/) | HTML |
 | **[Project-Zara](https://github.com/YourZara/Project-Zara)** | Interactive web experience combining motion, memory, and generative design. | JavaScript |
 | **[Poems](https://github.com/YourZara/Poems)** | Personal creative writing collection — includes The Eternal Memory chronicle, merged in from the former repository of the same name. | HTML |
 | **[YourZara](https://github.com/YourZara/YourZara)** | This profile repository — documentation and identity for the account. | — |
@@ -85,4 +85,4 @@ Related engineering work also lives under **[@DayaSah](https://github.com/DayaSa
 
 - 📧 **Email:** [foreverzaraa@gmail.com](mailto:foreverzaraa@gmail.com)
 - 👤 **Main account:** [@jagdishsah126](https://github.com/jagdishsah126)
-- 🌐 **Profile site:** [yourzara.github.io/YourZara](https://yourzara.github.io/YourZara/) — who I am, what I work on, and who I work for
+- 🌐 **Profile site:** [myzara.us.ci](https://myzara.us.ci/) — who I am, what I work on, and who I work for
